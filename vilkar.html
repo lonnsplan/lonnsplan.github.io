@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vilkår – Lønnsplan</title>
+<style>
+@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:"Space Grotesk";font-style:normal;font-weight:700;font-display:swap;src:url(space-grotesk-latin-700-normal.woff2) format('woff2')}
+:root{color-scheme:light dark;--bg:#f4f4f1;--surf:#fff;--ink:#0b0b0b;--mute:#5f5f5c;--line:#e6e6e2;--soft:#f0f0ed}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--surf:#151515;--ink:#f4f4f2;--mute:#a3a39f;--line:#262626;--soft:#1f1f1f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,sans-serif;overflow-wrap:break-word}
+main{max-width:620px;margin:0 auto;padding:calc(20px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+h1,h2{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.15}
+h1{font-size:28px;margin:0 0 6px}
+h2{font-size:19px;margin:26px 0 6px}
+p,li{margin:0 0 10px}
+ul{padding-left:20px;margin:0 0 10px}
+a{color:inherit}
+.kort{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:14px 16px;margin:16px 0}
+.kort p:last-child{margin:0}
+.dato{color:var(--mute);font-size:14px;margin:0}
+.mangler{border:2px dashed var(--mute);border-radius:12px;padding:10px 12px}
+body.iapp h1{display:none}
+/* Inne i appen (tilbudet, og arket under Opplysninger → Abonnement) */
+body.iapp{background:var(--surf)}
+body.iapp main{padding:2px 2px 24px}
+body.iapp .kort{background:var(--soft);border:0;margin-top:4px}
+.tilbake{margin:0 0 14px;font-size:15px;font-weight:600}
+.tilbake a{color:inherit}
+</style>
+</head>
+<body>
+<main>
+  <p class="tilbake"><a href="index.html">← Lønnsplan: hjelp og kontakt</a></p>
+  <h1>Vilkår for Lønnsplan</h1>
+  <p class="dato">Sist oppdatert 18. desember 2026</p>
+
+  <div class="kort">
+    <p><b>Kort fortalt:</b> Lønnsplan koster 49&nbsp;kr i måneden eller 399&nbsp;kr i året. Den første måneden er gratis første gang du abonnerer. Abonnementet fornyes av seg selv til du sier det opp. Du kan si det opp når som helst. Gjør det senest 24&nbsp;timer før gratismåneden eller perioden er over, så er du sikker på at du ikke betaler for en ny.</p>
+  </div>
+
+  <h2>Hvem du handler med</h2>
+  <p id="selger">Lønnsplan er laget av Joakim Kløvning, Markvegen&nbsp;3, 6030&nbsp;Langevåg. Telefon: <a id="telefon" href="tel:+4746446668" target="_top">464&nbsp;46&nbsp;668</a>. E-post: <a href="mailto:lonnsplan@hotmail.com" target="_top">lonnsplan@hotmail.com</a></p>
+
+  <h2>Pris og gratismåned</h2>
+  <ul>
+    <li>Abonnementet koster 49&nbsp;kr i måneden eller 399&nbsp;kr i året. Prisene er med merverdiavgift.</li>
+    <li>Første gang du abonnerer med kontoen din i appbutikken, er den første måneden gratis. Gratismåneden gis bare én gang per konto, også om du sletter appen og laster den ned igjen.</li>
+    <li>Si opp senest 24&nbsp;timer før gratismåneden er over, så er du sikker på at du ikke betaler. Ellers starter abonnementet du valgte, og du betaler for det.</li>
+  </ul>
+
+  <h2>Betaling, fornyelse og oppsigelse</h2>
+  <ul>
+    <li>Du kjøper abonnementet i appen og betaler gjennom appbutikken du lastet ned appen fra. Velg måned eller år på betalingssiden, trykk knappen under prisene og bekreft kjøpet i appbutikken. Til du har bekreftet, kan du avbryte eller velge noe annet. Avtalen inngås på norsk, og appbutikken sender deg en kvittering. Appbutikkens egne vilkår for kjøp gjelder også.</li>
+    <li>Abonnementet fornyes automatisk for en ny måned eller et nytt år til du sier det opp. Appbutikken trekker beløpet.</li>
+    <li>Du sier opp i appbutikken, der abonnementene for kontoen din står. I appen kommer du dit fra Opplysninger → Abonnement → Administrer abonnement. Si opp senest 24&nbsp;timer før neste periode starter, så er du sikker på at den ikke fornyes. Får du det ikke til, sender du oss en e-post, så hjelper vi deg.</li>
+    <li>Sier du opp, har du abonnementet ut perioden du har betalt for.</li>
+    <li>Går prisen opp, får du beskjed i god tid før den nye prisen gjelder, og du kan si opp før det.</li>
+  </ul>
+
+  <h2>Refusjon</h2>
+  <p>Betalingen går gjennom appbutikken, og du ber om pengene tilbake der, etter appbutikkens regler. Du kan også sende oss en e-post. Disse vilkårene tar ikke fra deg noen av rettighetene du har etter forbrukerlovene.</p>
+
+  <h2>Uten abonnement</h2>
+  <p>Har du ikke abonnement (du har ikke startet gratismåneden, den er over, eller abonnementet har stoppet), ser du fortsatt vaktene du har lagt inn, og du kan ta sikkerhetskopi. Beløpene (lønn, skatt, utbetalt og sparing) er skjult, og du kan ikke legge inn, endre eller slette vakter og engangsbeløp. Ingenting slettes. Abonnerer du igjen, er alt der som før.</p>
+
+  <h2>Hva appen regner ut</h2>
+  <p>Lønnsplan regner ut et anslag over lønn, skatt og sparing ut fra det du legger inn. Skattetrekket regnes etter Skatteetatens trekktabeller, men det er lønnsslippen fra arbeidsgiveren din som gjelder. Sjekk tallene mot lønnsslippen. Lønnsplan er ikke laget av eller knyttet til Skatteetaten, Lånekassen eller andre myndigheter.</p>
+
+  <h2>Dataene dine</h2>
+  <p>Det du legger inn, lagres bare på telefonen din, og vi får det aldri. Les mer i <a href="personvern.html">personvernerklæringen</a>.</p>
+
+  <h2>Endringer i vilkårene</h2>
+  <p>Vilkårene står alltid i appen og på nettsiden til Lønnsplan, der du kan lagre eller skrive dem ut. Endrer vi dem, står datoen for endringen øverst. Er endringen viktig for deg, sier vi fra i en ny versjon av appen før den gjelder.</p>
+
+  <h2>Spørsmål og klage</h2>
+  <p>Har du spørsmål, eller vil du klage, sender du e-post til <a href="mailto:lonnsplan@hotmail.com" target="_top">lonnsplan@hotmail.com</a>. Blir vi ikke enige, kan du få hjelp fra Forbrukerrådet (forbrukerradet.no). Norsk lov gjelder.</p>
+</main>
+<script>if(location.hash==='#iapp'){document.body.classList.add('iapp');document.querySelectorAll('a[href$=".html"]').forEach(a=>{a.href+='#iapp'})}</script>
+</body>
+</html>

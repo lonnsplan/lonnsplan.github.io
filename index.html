@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lønnsplan – hjelp og kontakt</title>
+<meta name="description" content="Hjelp og kontakt for Lønnsplan, appen som regner ut lønn, skatt og sparing for deg med timelønn og vakter.">
+<link rel="icon" href="ikon.png">
+<link rel="apple-touch-icon" href="ikon.png">
+<style>
+@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:"Space Grotesk";font-style:normal;font-weight:700;font-display:swap;src:url(space-grotesk-latin-700-normal.woff2) format('woff2')}
+:root{color-scheme:light dark;--bg:#f4f4f1;--surf:#fff;--ink:#0b0b0b;--mute:#5f5f5c;--line:#e6e6e2;--mint:#b8f5d0}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--surf:#151515;--ink:#f4f4f2;--mute:#a3a39f;--line:#262626}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,sans-serif;overflow-wrap:break-word}
+main{max-width:620px;margin:0 auto;padding:calc(20px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.15}
+h1{font-size:28px;margin:0}
+h2{font-size:19px;margin:26px 0 6px}
+h3{font-size:16px;margin:18px 0 4px}
+p{margin:0 0 10px}
+a{color:inherit}
+.topp{display:flex;align-items:center;gap:14px;margin:4px 0 4px}
+.topp img{width:64px;height:64px;border-radius:15px;flex:none}
+.topp p{margin:2px 0 0;color:var(--mute)}
+.kort{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:14px 16px;margin:18px 0}
+.kort h2{margin-top:0}
+.kort p:last-child{margin:0}
+.epost{font-weight:600}
+.mangler{border:2px dashed var(--mute);border-radius:12px;padding:10px 12px}
+.lenker{margin-top:26px;font-weight:600}
+.liten{color:var(--mute);font-size:14px}
+</style>
+</head>
+<body data-side="stotte">
+<main>
+  <div class="topp">
+    <img src="ikon.png" alt="" width="64" height="64">
+    <div>
+      <h1>Lønnsplan</h1>
+      <p>Lønn, skatt og sparing for deg med timelønn og vakter</p>
+    </div>
+  </div>
+
+  <div class="kort">
+    <h2>Kontakt</h2>
+    <p>Har du spørsmål, eller har noe gått galt? Send en e-post, og skriv gjerne hvilken telefon du har og hva som skjedde.</p>
+    <p class="epost" id="kontakt"><a href="mailto:lonnsplan@hotmail.com">lonnsplan@hotmail.com</a></p>
+    <p>Lønnsplan er laget av Joakim Kløvning, Markvegen&nbsp;3, 6030&nbsp;Langevåg. Telefon: <a id="telefon" href="tel:+4746446668">464&nbsp;46&nbsp;668</a></p>
+  </div>
+
+  <h2>Vanlige spørsmål</h2>
+
+  <h3>Hvordan sier jeg opp abonnementet?</h3>
+  <p>Du sier opp i appbutikken, der abonnementene for kontoen din står. I appen kommer du dit fra Opplysninger → Abonnement → Administrer abonnement. Si opp senest 24&nbsp;timer før neste periode starter, så er du sikker på at den ikke fornyes.</p>
+
+  <h3>Jeg har betalt, men ser ikke tallene</h3>
+  <p>Trykk «Gjenopprett kjøp» under Opplysninger → Abonnement. Bruk den samme kontoen i appbutikken som da du kjøpte.</p>
+
+  <h3>Hvordan tar jeg med meg dataene til en ny telefon?</h3>
+  <p>Trykk «Kopier sikkerhetskopi» under Opplysninger → Sikkerhetskopi og påminnelse, og send kopien til deg selv, for eksempel på e-post. Når du åpner appen på den nye telefonen, trykker du «Gjenopprett sikkerhetskopi» på den første siden, limer inn kopien og trykker «Erstatt dataene med denne».</p>
+  <p>Abonnementet følger kontoen i appbutikken, så du får det tilbake med «Gjenopprett kjøp». Bytter du til en annen type telefon, må du abonnere på nytt der. Husk da å si opp det gamle.</p>
+
+  <h3>Tallene stemmer ikke med lønnsslippen</h3>
+  <p>Sjekk timelønna, tilleggene, skattekortet og dagen lønna regnes fra, under Opplysninger. Lønnsplan regner ut et anslag, og det er lønnsslippen fra arbeidsgiveren som gjelder.</p>
+
+  <h3>Hvor lagres det jeg skriver inn?</h3>
+  <p>Bare på telefonen din. Appen sender det aldri noe sted, og vi får det ikke.</p>
+
+  <p class="lenker"><a href="personvern.html">Personvernerklæring</a> · <a href="vilkar.html">Vilkår</a></p>
+  <p class="liten">Lønnsplan er ikke laget av eller knyttet til Skatteetaten, Lånekassen eller andre myndigheter.</p>
+</main>
+</body>
+</html>
